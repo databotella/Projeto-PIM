@@ -1,0 +1,6 @@
+@ApiPIM_HostAddress = http://localhost:5229
+
+GET {{ApiPIM_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

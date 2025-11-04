@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ApiPIM", "ApiPIM\ApiPIM.csproj", "{10595B45-CEAC-4C20-9ECF-59BCD291DDFE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TechAssist", "..\TechAssist\TechAssist\TechAssist.csproj", "{3C99C812-4195-69D6-89C2-34635A1A0A61}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10595B45-CEAC-4C20-9ECF-59BCD291DDFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10595B45-CEAC-4C20-9ECF-59BCD291DDFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10595B45-CEAC-4C20-9ECF-59BCD291DDFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10595B45-CEAC-4C20-9ECF-59BCD291DDFE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C99C812-4195-69D6-89C2-34635A1A0A61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C99C812-4195-69D6-89C2-34635A1A0A61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C99C812-4195-69D6-89C2-34635A1A0A61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C99C812-4195-69D6-89C2-34635A1A0A61}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CE41EF91-E3B1-497E-BCD1-27AE49BEBB9E}
+	EndGlobalSection
+EndGlobal

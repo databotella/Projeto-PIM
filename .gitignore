@@ -1,0 +1,15 @@
+# Visual Studio / .NET
+*.sln.docstates
+*.suo
+*.user
+*.config.user
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Arquivo específico que vi no seu 'ls'
+ApiPIM.slnLaunch.user
+
+# Se 'TechAssist' for um projeto Node.js (React, Angular, Vue, etc.)
+# Adicione a linha abaixo:
+# node_modules/
